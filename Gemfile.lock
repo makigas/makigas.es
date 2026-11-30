@@ -162,8 +162,8 @@ GEM
     erubi (1.13.1)
     et-orbi (1.4.2)
       tzinfo
-    factory_bot (6.6.0)
-      activesupport (>= 6.1.0)
+    factory_bot (6.7.0)
+      activesupport (>= 7.0.0)
     factory_bot_rails (6.5.1)
       factory_bot (~> 6.5)
       railties (>= 6.1.0)
@@ -575,13 +575,13 @@ GEM
       crack (>= 0.3.2)
       hashdiff (>= 0.4.0, < 2.0.0)
     websocket (1.2.11)
-    websocket-driver (0.9.0)
+    websocket-driver (0.9.1)
       base64
       websocket-extensions (>= 0.2.0)
     websocket-extensions (0.2.0)
     xpath (3.2.0)
       nokogiri (~> 1.8)
-    yard (0.9.45)
+    yard (0.9.46)
     zeitwerk (2.8.3)
 
 PLATFORMS
@@ -604,7 +604,7 @@ DEPENDENCIES
   debug
   devise
   dotenv-rails (~> 3.2.0)
-  factory_bot (~> 6.6.0)
+  factory_bot (~> 6.7.0)
   factory_bot_rails (~> 6.5.1)
   faraday (~> 2.15.0)
   friendly_id

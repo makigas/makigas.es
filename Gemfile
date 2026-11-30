@@ -76,7 +76,7 @@ end
 
 # Test tools that must be available in development mode
 group :development, :test do
-  gem 'factory_bot', '~> 6.6.0'
+  gem 'factory_bot', '~> 6.7.0'
   gem 'factory_bot_rails', '~> 6.5.1'
   gem 'fuubar'
   gem 'rspec', '~> 3.13'
