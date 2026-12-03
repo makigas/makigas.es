@@ -2,7 +2,7 @@
 ruby = "4.0.10"
 node = "26.13.1"
 pnpm = "12.22.0"
-postgres = "19.0"
+postgres = "18.7"
 
 [tasks."db:init"]
 description = "Initialize the local PostgreSQL cluster"
