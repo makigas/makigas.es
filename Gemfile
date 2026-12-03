@@ -25,7 +25,7 @@ gem 'solid_queue', '~> 1.7'
 
 # Application extras
 gem 'acts_as_list'
-gem 'aws-sdk-s3', '~> 1.245.0'
+gem 'aws-sdk-s3', '~> 1.246.0'
 gem 'blueprinter'
 gem 'bootstrap-kaminari-views', '~> 0.0.5'
 gem 'chroma'
@@ -65,18 +65,18 @@ group :development do
 
   # Lint tools
   gem 'overcommit', '~> 0.76.0', require: false
-  gem 'rubocop', '~> 1.92.1', require: false
+  gem 'rubocop', '~> 1.93.0', require: false
   gem 'rubocop-capybara', '~> 3.1.0', require: false
   gem 'rubocop-factory_bot', '~> 2.28.0', require: false
   gem 'rubocop-rails', '~> 2.38.0', require: false
   gem 'rubocop-rake', '~> 0.7.1', require: false
-  gem 'rubocop-rspec', '~> 3.10.2', require: false
+  gem 'rubocop-rspec', '~> 3.11.0', require: false
   gem 'rubocop-rspec_rails', '~> 2.33.0', require: false
 end
 
 # Test tools that must be available in development mode
 group :development, :test do
-  gem 'factory_bot', '~> 6.6.0'
+  gem 'factory_bot', '~> 6.7.0'
   gem 'factory_bot_rails', '~> 6.5.1'
   gem 'fuubar'
   gem 'rspec', '~> 3.13'
