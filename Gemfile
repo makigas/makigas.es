@@ -25,7 +25,7 @@ gem 'solid_queue', '~> 1.7'
 
 # Application extras
 gem 'acts_as_list'
-gem 'aws-sdk-s3', '~> 1.245.0'
+gem 'aws-sdk-s3', '~> 1.246.0'
 gem 'blueprinter'
 gem 'bootstrap-kaminari-views', '~> 0.0.5'
 gem 'chroma'
