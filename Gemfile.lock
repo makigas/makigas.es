@@ -1,7 +1,7 @@
 GEM
   remote: https://beta.gem.coop/
   specs:
-    action_text-trix (2.1.19)
+    action_text-trix (2.1.20)
       railties
     actioncable (8.1.4.1)
       actionpack (= 8.1.4.1)
@@ -85,8 +85,8 @@ GEM
       activesupport (>= 6.0.0)
     ast (2.4.3)
     aws-eventstream (1.4.1)
-    aws-partitions (1.1316.0)
-    aws-sdk-core (3.274.0)
+    aws-partitions (1.1317.0)
+    aws-sdk-core (3.275.0)
       aws-eventstream (~> 1, >= 1.4.1)
       aws-partitions (~> 1, >= 1.992.0)
       aws-sigv4 (~> 1.9)
@@ -137,7 +137,7 @@ GEM
       bigdecimal
       rexml
     crass (1.0.9)
-    css_parser (3.5.0)
+    css_parser (3.6.0)
       addressable
       base64
       ssrf_filter (~> 1.5)

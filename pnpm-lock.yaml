@@ -254,13 +254,13 @@ importers:
         version: 10.1.9(eslint@10.16.0)
       eslint-plugin-prettier:
         specifier: 5.5.7
-        version: 5.5.7(eslint-config-prettier@10.1.9(eslint@10.16.0))(eslint@10.16.0)(prettier@3.10.1)
+        version: 5.5.7(eslint-config-prettier@10.1.9(eslint@10.16.0))(eslint@10.16.0)(prettier@3.10.2)
       globals:
         specifier: 17.15.0
         version: 17.15.0
       prettier:
-        specifier: 3.10.1
-        version: 3.10.1
+        specifier: 3.10.2
+        version: 3.10.2
       rimraf:
         specifier: 6.1.4
         version: 6.1.4
@@ -275,7 +275,7 @@ importers:
         version: 18.0.0(postcss@8.5.34)(stylelint@18.2.0)
       stylelint-prettier:
         specifier: 5.1.0
-        version: 5.1.0(prettier@3.10.1)(stylelint@18.2.0)
+        version: 5.1.0(prettier@3.10.2)(stylelint@18.2.0)
       stylelint-scss:
         specifier: 7.5.0
         version: 7.5.0(stylelint@18.2.0)
@@ -790,8 +790,8 @@ packages:
     resolution: {integrity: sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==}
     engines: {node: 18 || 20 || >=22}
 
-  baseline-browser-mapping@2.11.41:
-    resolution: {integrity: sha512-yjL/sZCpbpL0ocwmrUe1YFUelyMcifcByF4UYCBDyubFXQRs3lUjo9VoPKdjoFFhmzLAAGNJb1GBBCQJ6B4eyg==}
+  baseline-browser-mapping@2.11.42:
+    resolution: {integrity: sha512-zZavzWoNo65+3gcv5AQetEgQ86Rbsge3QPe3wjQFjl1D4/mYzqreOR6DkE0SMMBqYr95w0mLi+69+V0SSeOStQ==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -860,8 +860,8 @@ packages:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
     engines: {node: '>=8'}
 
-  electron-to-chromium@1.5.497:
-    resolution: {integrity: sha512-6AOdatCqk0KqRbYrO2+ZfyE6I4ukT07lGc0uXBPapvIg4vZ00hg+8kdO19nL7PVfS2pQBTb9yzdt1efkz02vvw==}
+  electron-to-chromium@1.5.501:
+    resolution: {integrity: sha512-UVcdnFm1UW3UZBBL/Nsi7mLqdxGqUbzW0rO0WsdEqwJr4vnFWrs93MBig2neS0TnQ5MUCwg3y91FhM/+oZE4hg==}
 
   env-paths@2.2.1:
     resolution: {integrity: sha512-+h1lkLKhZMTYjog1VEpJNG7NZJWcuc2DDk/qsqSTRRCOXiLjeQ1d1/udrUGhqMxUgAlwKNZ0cf2uqan5GLuS2A==}
@@ -1282,8 +1282,8 @@ packages:
     resolution: {integrity: sha512-SxToR7P8Y2lWmv/kTzVLC1t/GDI2WGjMwNhLLE9qtH8Q13C+aEmuRlzDst4Up4s0Wc8sF2M+J57iB3cMLqftfg==}
     engines: {node: '>=6.0.0'}
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -1871,7 +1871,7 @@ snapshots:
 
   balanced-match@4.0.4: {}
 
-  baseline-browser-mapping@2.11.41: {}
+  baseline-browser-mapping@2.11.42: {}
 
   bootstrap-icons@1.13.2: {}
 
@@ -1885,9 +1885,9 @@ snapshots:
 
   browserslist@4.29.6:
     dependencies:
-      baseline-browser-mapping: 2.11.41
+      baseline-browser-mapping: 2.11.42
       caniuse-lite: 1.0.30001829
-      electron-to-chromium: 1.5.497
+      electron-to-chromium: 1.5.501
       node-releases: 2.0.67
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
@@ -1940,7 +1940,7 @@ snapshots:
   detect-libc@2.1.2:
     optional: true
 
-  electron-to-chromium@1.5.497: {}
+  electron-to-chromium@1.5.501: {}
 
   env-paths@2.2.1: {}
 
@@ -1993,10 +1993,10 @@ snapshots:
 
   eslint-formatter-compact@9.0.1: {}
 
-  eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.9(eslint@10.16.0))(eslint@10.16.0)(prettier@3.10.1):
+  eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.9(eslint@10.16.0))(eslint@10.16.0)(prettier@3.10.2):
     dependencies:
       eslint: 10.16.0
-      prettier: 3.10.1
+      prettier: 3.10.2
       prettier-linter-helpers: 1.0.1
       synckit: 0.12.3
     optionalDependencies:
@@ -2326,7 +2326,7 @@ snapshots:
     dependencies:
       fast-diff: 1.3.0
 
-  prettier@3.10.1: {}
+  prettier@3.10.2: {}
 
   punycode@2.3.1: {}
 
@@ -2411,9 +2411,9 @@ snapshots:
       stylelint: 18.2.0
       stylelint-config-recommended: 19.1.0(stylelint@18.2.0)
 
-  stylelint-prettier@5.1.0(prettier@3.10.1)(stylelint@18.2.0):
+  stylelint-prettier@5.1.0(prettier@3.10.2)(stylelint@18.2.0):
     dependencies:
-      prettier: 3.10.1
+      prettier: 3.10.2
       prettier-linter-helpers: 1.0.1
       stylelint: 18.2.0
 
