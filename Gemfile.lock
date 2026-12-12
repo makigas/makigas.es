@@ -663,7 +663,7 @@ DEPENDENCIES
   webmock (~> 4.0)
 
 RUBY VERSION
-  ruby 4.0.10
+  ruby 4.1.0.preview2
 
 BUNDLED WITH
   4.1.1

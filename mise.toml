@@ -1,5 +1,5 @@
 [tools]
-ruby = "4.0.10"
+ruby = "4.1.0-preview2"
 node = "26.15.0"
 pnpm = "12.27.0"
 postgres = "18.7"
