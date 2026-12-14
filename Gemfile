@@ -30,7 +30,7 @@ gem 'blueprinter'
 gem 'bootstrap-kaminari-views', '~> 0.0.5'
 gem 'chroma'
 gem 'devise'
-gem 'faraday', '~> 2.15.0'
+gem 'faraday', '~> 2.16.0'
 gem 'friendly_id'
 gem 'haml-rails', '~> 3.1.0'
 gem 'image_processing', '~> 2.2'
@@ -87,6 +87,6 @@ end
 group :test do
   gem 'capybara', '~> 3.40.0'
   gem 'capybara-screenshot', '~> 1.0.27'
-  gem 'selenium-webdriver', '~> 4.54.0'
-  gem 'webmock', '~> 4.0'
+  gem 'selenium-webdriver', '~> 4.55.0'
+  gem 'webmock', '~> 5.0.0'
 end
