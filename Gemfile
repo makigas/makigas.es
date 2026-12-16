@@ -8,7 +8,7 @@ gem 'dotenv-rails', '~> 3.2.0'
 gem 'rake', '~> 13.4.2'
 
 # Base Ruby on Rails distribution
-gem 'bootsnap', '~> 1.26.0'
+gem 'bootsnap', '~> 1.27.0'
 gem 'jbuilder', '~> 2.15.1'
 gem 'jsbundling-rails'
 gem 'nokogiri', '~> 1.19.4'
