@@ -86,7 +86,7 @@ GEM
     ast (2.4.3)
     aws-eventstream (1.4.1)
     aws-partitions (1.1320.0)
-    aws-sdk-core (3.275.0)
+    aws-sdk-core (3.276.0)
       aws-eventstream (~> 1, >= 1.4.1)
       aws-partitions (~> 1, >= 1.992.0)
       aws-sigv4 (~> 1.9)
@@ -95,11 +95,11 @@ GEM
       jmespath (~> 1, >= 1.6.1)
       logger
       rexml (~> 3.4, >= 3.4.2)
-    aws-sdk-kms (1.146.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-sdk-kms (1.147.0)
+      aws-sdk-core (~> 3, >= 3.276.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-s3 (1.247.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-sdk-s3 (1.248.0)
+      aws-sdk-core (~> 3, >= 3.276.0)
       aws-sdk-kms (~> 1)
       aws-sigv4 (~> 1.5)
     aws-sigv4 (1.12.1)
@@ -136,7 +136,7 @@ GEM
     crack (1.0.1)
       bigdecimal
       rexml
-    crass (1.0.9)
+    crass (1.0.10)
     css_parser (3.6.0)
       addressable
       base64
@@ -452,7 +452,7 @@ GEM
     responders (3.2.1)
       actionpack (>= 7.0)
       railties (>= 7.0)
-    rexml (3.4.7)
+    rexml (3.4.8)
     rouge (5.1.0)
       strscan (~> 3.1)
     rspec (3.13.2)
@@ -601,7 +601,7 @@ PLATFORMS
 DEPENDENCIES
   acts_as_list
   annotaterb (~> 4.26.0)
-  aws-sdk-s3 (~> 1.247.0)
+  aws-sdk-s3 (~> 1.248.0)
   blueprinter
   bootsnap (~> 1.27.0)
   bootstrap-kaminari-views (~> 0.0.5)
