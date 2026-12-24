@@ -141,9 +141,9 @@ GEM
       addressable
       base64
       ssrf_filter (~> 1.5)
-    csv (3.3.7)
+    csv (3.3.8)
     date (3.7.1)
-    debug (1.13.0)
+    debug (1.13.2)
       irb (~> 1.17)
       reline (>= 0.3.8)
     devise (5.0.4)
@@ -452,7 +452,7 @@ GEM
     responders (3.2.1)
       actionpack (>= 7.0)
       railties (>= 7.0)
-    rexml (3.4.9)
+    rexml (3.5.0)
     rouge (5.1.0)
       strscan (~> 3.1)
     rspec (3.13.2)
@@ -519,7 +519,7 @@ GEM
     ruby-vips (2.3.0)
       ffi (~> 1.12)
       logger
-    rubyzip (3.7.1)
+    rubyzip (3.8.0)
     securerandom (0.4.1)
     selenium-webdriver (4.55.0)
       base64 (~> 0.2)
