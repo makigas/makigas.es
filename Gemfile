@@ -30,7 +30,7 @@ gem 'blueprinter'
 gem 'bootstrap-kaminari-views', '~> 0.0.5'
 gem 'chroma'
 gem 'devise'
-gem 'faraday', '~> 2.16.0'
+gem 'faraday', '~> 2.17.0'
 gem 'friendly_id'
 gem 'haml-rails', '~> 3.1.0'
 gem 'image_processing', '~> 2.2'
@@ -71,7 +71,7 @@ group :development do
   gem 'rubocop-rails', '~> 2.38.0', require: false
   gem 'rubocop-rake', '~> 0.7.1', require: false
   gem 'rubocop-rspec', '~> 3.11.0', require: false
-  gem 'rubocop-rspec_rails', '~> 2.33.0', require: false
+  gem 'rubocop-rspec_rails', '~> 2.34.0', require: false
 end
 
 # Test tools that must be available in development mode
@@ -88,5 +88,5 @@ group :test do
   gem 'capybara', '~> 3.40.0'
   gem 'capybara-screenshot', '~> 1.0.27'
   gem 'selenium-webdriver', '~> 4.55.0'
-  gem 'webmock', '~> 5.1.0'
+  gem 'webmock', '~> 6.0.0'
 end

@@ -8,7 +8,7 @@ RSpec.configure do |config|
       .with(query: hash_including('page' => { 'limit' => '5' }, 'sort' => '-createdAt'))
       .to_return(
         headers: { 'Content-Type' => 'application/json' },
-        body: Rails.root.join('spec/fixtures/forum/discussions.json').read
+        body: file_fixture('forum/discussions.json').read
       )
   end
 end
