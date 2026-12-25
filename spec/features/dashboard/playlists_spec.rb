@@ -41,8 +41,8 @@ RSpec.describe 'Dashboard playlists' do
       fill_in 'Título', with: 'My Playlist'
       fill_in 'Descripción', with: 'This is a playlist part of my site'
       fill_in 'ID de YouTube', with: 'AABBCCDDEEFF'
-      attach_file 'Miniatura', Rails.root.join('spec/fixtures/playlist.png')
-      attach_file 'Tarjeta', Rails.root.join('spec/fixtures/card.jpg')
+      attach_file 'Miniatura', file_fixture('playlist.png')
+      attach_file 'Tarjeta', file_fixture('card.jpg')
       click_on 'Crear Lista de reproducción'
 
       aggregate_failures do
