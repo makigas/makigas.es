@@ -232,7 +232,7 @@ GEM
       multi_xml (>= 0.5.2)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    image_processing (2.3.1)
+    image_processing (2.3.2)
     importmap-rails (2.2.3)
       actionpack (>= 6.0.0)
       activesupport (>= 6.0.0)
@@ -446,7 +446,7 @@ GEM
       rbs (>= 4.0.0)
       tsort
     redcarpet (3.6.1)
-    regexp_parser (2.13.4)
+    regexp_parser (2.14.0)
     reline (0.8.0)
       io-console (~> 0.9)
     responders (3.2.1)
@@ -595,6 +595,7 @@ PLATFORMS
   aarch64-linux
   arm64-darwin-23
   arm64-darwin-25
+  arm64-darwin-27
   x86_64-linux
   x86_64-linux-musl
 
