@@ -265,20 +265,20 @@ importers:
         specifier: 6.1.6
         version: 6.1.6
       stylelint:
-        specifier: 18.2.0
-        version: 18.2.0
+        specifier: 18.3.0
+        version: 18.3.0
       stylelint-config-recommended-scss:
         specifier: 18.0.0
-        version: 18.0.0(postcss@8.5.35)(stylelint@18.2.0)
+        version: 18.0.0(postcss@8.5.35)(stylelint@18.3.0)
       stylelint-config-standard-scss:
         specifier: 18.0.0
-        version: 18.0.0(postcss@8.5.35)(stylelint@18.2.0)
+        version: 18.0.0(postcss@8.5.35)(stylelint@18.3.0)
       stylelint-prettier:
         specifier: 5.1.0
-        version: 5.1.0(prettier@3.10.3)(stylelint@18.2.0)
+        version: 5.1.0(prettier@3.10.3)(stylelint@18.3.0)
       stylelint-scss:
         specifier: 7.5.0
-        version: 7.5.0(stylelint@18.2.0)
+        version: 7.5.0(stylelint@18.3.0)
 
 packages:
 
@@ -1391,8 +1391,8 @@ packages:
     peerDependencies:
       stylelint: ^16.8.2 || ^17.0.0 || ^18.0.0
 
-  stylelint@18.2.0:
-    resolution: {integrity: sha512-QTXlfi4m+jnei3ZgWOk4NqtLdCXEGNaM8MYAu9mCx+f+WrXJXL6qZiM9mA/GU8ZFZLZry/8vxFwPJTBVcy5MfQ==}
+  stylelint@18.3.0:
+    resolution: {integrity: sha512-fcsBqord5OCCGr++dbfhKoa2UIwSnxJOqzRAb6IREBJJRKs3h7kS5JzhgnYOJxh0wXvS2wh1LXIdumdSPsktbw==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
 
@@ -1412,8 +1412,8 @@ packages:
     resolution: {integrity: sha512-XleUoc9uwGXqjWwXaUTZAmzMcFZ5858QA2vvx1Ur5xIcixXIP+8LnFDgRplU30us6teqdlskFfu+ae4K79Ooew==}
     engines: {node: '>= 0.8.0'}
 
-  update-browserslist-db@1.4.0:
-    resolution: {integrity: sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==}
+  update-browserslist-db@1.4.1:
+    resolution: {integrity: sha512-6wmRjs6dnDMdO/Lez70VsBVHFnnKnhH2klppmVds65i3Pf4U93jaxLp789FgG0lJcAdED7bvxPSK5HFDvbMlzQ==}
     hasBin: true
     peerDependencies:
       browserslist: '>= 4.21.0'
@@ -1881,7 +1881,7 @@ snapshots:
       caniuse-lite: 1.0.30001835
       electron-to-chromium: 1.5.514
       node-releases: 2.0.70
-      update-browserslist-db: 1.4.0(browserslist@4.30.0)
+      update-browserslist-db: 1.4.1(browserslist@4.30.0)
 
   cacheable@2.6.0:
     dependencies:
@@ -2371,39 +2371,39 @@ snapshots:
     dependencies:
       ansi-regex: 6.6.0
 
-  stylelint-config-recommended-scss@18.0.0(postcss@8.5.35)(stylelint@18.2.0):
+  stylelint-config-recommended-scss@18.0.0(postcss@8.5.35)(stylelint@18.3.0):
     dependencies:
       postcss-scss: 4.0.9(postcss@8.5.35)
-      stylelint: 18.2.0
-      stylelint-config-recommended: 19.1.0(stylelint@18.2.0)
-      stylelint-scss: 7.5.0(stylelint@18.2.0)
+      stylelint: 18.3.0
+      stylelint-config-recommended: 19.1.0(stylelint@18.3.0)
+      stylelint-scss: 7.5.0(stylelint@18.3.0)
     optionalDependencies:
       postcss: 8.5.35
 
-  stylelint-config-recommended@19.1.0(stylelint@18.2.0):
+  stylelint-config-recommended@19.1.0(stylelint@18.3.0):
     dependencies:
-      stylelint: 18.2.0
+      stylelint: 18.3.0
 
-  stylelint-config-standard-scss@18.0.0(postcss@8.5.35)(stylelint@18.2.0):
+  stylelint-config-standard-scss@18.0.0(postcss@8.5.35)(stylelint@18.3.0):
     dependencies:
-      stylelint: 18.2.0
-      stylelint-config-recommended-scss: 18.0.0(postcss@8.5.35)(stylelint@18.2.0)
-      stylelint-config-standard: 41.1.0(stylelint@18.2.0)
+      stylelint: 18.3.0
+      stylelint-config-recommended-scss: 18.0.0(postcss@8.5.35)(stylelint@18.3.0)
+      stylelint-config-standard: 41.1.0(stylelint@18.3.0)
     optionalDependencies:
       postcss: 8.5.35
 
-  stylelint-config-standard@41.1.0(stylelint@18.2.0):
+  stylelint-config-standard@41.1.0(stylelint@18.3.0):
     dependencies:
-      stylelint: 18.2.0
-      stylelint-config-recommended: 19.1.0(stylelint@18.2.0)
+      stylelint: 18.3.0
+      stylelint-config-recommended: 19.1.0(stylelint@18.3.0)
 
-  stylelint-prettier@5.1.0(prettier@3.10.3)(stylelint@18.2.0):
+  stylelint-prettier@5.1.0(prettier@3.10.3)(stylelint@18.3.0):
     dependencies:
       prettier: 3.10.3
       prettier-linter-helpers: 1.0.1
-      stylelint: 18.2.0
+      stylelint: 18.3.0
 
-  stylelint-scss@7.5.0(stylelint@18.2.0):
+  stylelint-scss@7.5.0(stylelint@18.3.0):
     dependencies:
       '@csstools/css-calc': 3.4.4(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
@@ -2416,9 +2416,9 @@ snapshots:
       postcss-resolve-nested-selector: 0.1.7
       postcss-selector-parser: 7.2.1
       postcss-value-parser: 4.2.0
-      stylelint: 18.2.0
+      stylelint: 18.3.0
 
-  stylelint@18.2.0:
+  stylelint@18.3.0:
     dependencies:
       '@csstools/css-calc': 3.4.4(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
@@ -2456,7 +2456,7 @@ snapshots:
     dependencies:
       prelude-ls: 1.2.1
 
-  update-browserslist-db@1.4.0(browserslist@4.30.0):
+  update-browserslist-db@1.4.1(browserslist@4.30.0):
     dependencies:
       browserslist: 4.30.0
       escalade: 3.2.0
